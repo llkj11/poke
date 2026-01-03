@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon Matchup | Type Calculator</title>
+    <meta name="description" content="Quick type matchup calculator for Pokémon Legends: Z-A">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=2">
+</head>
+
+<body>
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="logo">⚔️ Pokémon Matchup</h1>
+            <div class="mode-toggle">
+                <button class="mode-btn active" id="mode-za" data-mode="za">Z-A</button>
+                <button class="mode-btn" id="mode-all" data-mode="all">All</button>
+            </div>
+        </header>
+
+        <!-- Main Battle Area -->
+        <main class="battle-area">
+            <!-- My Pokémon -->
+            <div class="fighter fighter--my" id="my-fighter">
+                <div class="fighter-label">MY POKÉMON</div>
+                <div class="search-wrapper">
+                    <input type="text" id="my-search" class="search-input" placeholder="Type name + Enter"
+                        autocomplete="off">
+                    <div class="dropdown" id="my-dropdown"></div>
+                </div>
+                <div class="fighter-display" id="my-display">
+                    <div class="empty-state">Select a Pokémon</div>
+                </div>
+                <div class="level-row">
+                    <input type="number" id="my-level" class="level-input" placeholder="Lv" min="1" max="100">
+                    <label class="alpha-toggle">
+                        <input type="checkbox" id="my-alpha">
+                        <span class="alpha-label">α Alpha</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- VS / Matchup Result -->
+            <div class="versus-section" id="versus-section">
+                <div class="vs-badge">VS</div>
+                <div class="matchup-result" id="matchup-result">
+                    <!-- Matchup verdict appears here -->
+                </div>
+            </div>
+
+            <!-- Enemy Pokémon -->
+            <div class="fighter fighter--enemy" id="enemy-fighter">
+                <div class="fighter-label">ENEMY</div>
+                <div class="search-wrapper">
+                    <input type="text" id="enemy-search" class="search-input" placeholder="Type name + Enter"
+                        autocomplete="off">
+                    <div class="dropdown" id="enemy-dropdown"></div>
+                </div>
+                <div class="fighter-display" id="enemy-display">
+                    <div class="empty-state">Select a Pokémon</div>
+                </div>
+                <div class="level-row">
+                    <input type="number" id="enemy-level" class="level-input" placeholder="Lv" min="1" max="100">
+                    <label class="alpha-toggle">
+                        <input type="checkbox" id="enemy-alpha">
+                        <span class="alpha-label">α Alpha</span>
+                    </label>
+                </div>
+            </div>
+        </main>
+
+
+    </div>
+
+    <script src="app.js?v=2"></script>
+</body>
+
+</html>
